@@ -1,3 +1,4 @@
+import { dirname } from "node:path";
 import { unified } from "@astrojs/markdown-remark";
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
@@ -18,6 +19,7 @@ import rehypeCallouts from "rehype-callouts";
 import rehypeExternalLinks from "rehype-external-links";
 import rehypeSlug from "rehype-slug";
 import rehypeUnwrapImages from "rehype-unwrap-images";
+import ts from "typescript";
 import { remarkPele } from "./src/utils/remark-pele";
 
 const vercelUrl = process.env.VERCEL_URL;
@@ -62,7 +64,16 @@ export default defineConfig({
 
   integrations: [
     expressiveCode({
-      plugins: [expressiveCodeTwoSlash()],
+      plugins: [
+        expressiveCodeTwoSlash({
+          twoslashOptions: {
+            // passing twoslashOptions drops the plugin's default tags
+            customTags: ["annotate", "log", "warn", "error"],
+            // the plugin ignores its own lib dir, and the @typescript/typescript6 shim has no lib.*.d.ts
+            tsLibDirectory: dirname(ts.getDefaultLibFilePath({})),
+          },
+        }),
+      ],
       shiki: { transformers: [transformerColorizedBrackets()] },
       styleOverrides: {
         codeFontFamily: "var(--font-mono)",
