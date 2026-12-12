@@ -17,7 +17,7 @@
         "@commitlint/types": "21.3.0",
         "@emnapi/runtime": "1.11.3",
         "@expressive-code/core": "0.44.4",
-        "@iconify-json/devicon": "1.2.88",
+        "@iconify-json/devicon": "1.2.90",
         "@iconify-json/logos": "1.2.21",
         "@iconify-json/lucide": "1.2.164",
         "@iconify-json/simple-icons": "1.2.105",
@@ -296,7 +296,7 @@
 
     "@humanwhocodes/retry": ["@humanwhocodes/retry@0.4.3", "", {}, "sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ=="],
 
-    "@iconify-json/devicon": ["@iconify-json/devicon@1.2.88", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-PFJpYZ9HkV12p+kd60+xp42I0Gm8JnCMWtTQ1zZaZk9OR44ozEQRhMhtPMTCveHm0ujwtKhLs0Zy5t+xCdqTVw=="],
+    "@iconify-json/devicon": ["@iconify-json/devicon@1.2.90", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-6pf9q89wG0K+0N2/5MaoJKZEylF5856U1TZ9lKxiuQQKcrFGWCDqrJJsH9n0Pwh4WDGov5MBdpkxHdI0WRqShw=="],
 
     "@iconify-json/logos": ["@iconify-json/logos@1.2.21", "", { "dependencies": { "@iconify/types": "*" } }, "sha512-iGTg0qaVfEvrmz7Cml9zDlv8S5wSOjn9Jg4MoTml9o/GKpMDbeF/tgtbPfR7/0UhzMnBfmmiKeyG6hlR3KpaaA=="],
 
