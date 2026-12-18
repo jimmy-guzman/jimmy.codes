@@ -6,7 +6,6 @@
 
 @plugin "daisyui" {
   logs: false;
-  exclude: properties; /* https://github.com/saadeghi/daisyui/issues/3882 */
 }
 
 /* ---------------------------------------------
