@@ -50,7 +50,7 @@
     "@iconify-json/simple-icons": "1.2.107",
     "@iconify-json/skill-icons": "1.2.4",
     "@iconify/tailwind4": "1.2.3",
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@shikijs/colorized-brackets": "4.6.1",
     "@tailwindcss/typography": "0.5.20",
     "@tailwindcss/vite": "4.3.5",
