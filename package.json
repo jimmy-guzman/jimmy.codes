@@ -61,7 +61,7 @@
     "@types/react": "19.3.4",
     "@typescript/native": "npm:typescript@7.0.2",
     "@unplugin-pwa/core": "0.0.13",
-    "@vercel/og": "1.2.0",
+    "@vercel/og": "1.4.0",
     "@vite-pwa/assets-generator": "2.0.0",
     "@vite-pwa/astro": "2.0.5",
     "@vitest/coverage-v8": "5.1.2",
